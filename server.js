@@ -3,7 +3,7 @@ const fetch    = require("node-fetch");
 const app      = express();
 const PORT     = process.env.PORT || 3000;
 
-const GAS_URL  = "https://script.google.com/macros/s/AKfycbwIY2hq6skp0S6edZo34k3s_DUA2EE1YjXTB4seYl3ioEi-v3iRo-o5jfnfhRv_u5ZFnQ/exec";
+const GAS_URL = "https://script.google.com/macros/s/AKfycbyPOp_8SdXfF22Ryv2IMZnWJiKejflJbUXglG5d2vlImljsHO6OTrpEiWyBabfwC1w1fg/exec";
 
 // Allow all origins
 app.use(function(req, res, next) {
